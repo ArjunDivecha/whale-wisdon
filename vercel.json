@@ -1,0 +1,8 @@
+{
+  "framework": "vite",
+  "functions": {
+    "api/analyze-letter.js": {
+      "maxDuration": 60
+    }
+  }
+}
